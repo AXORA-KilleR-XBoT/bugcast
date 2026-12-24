@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="700" viewBox="0 0 760 700" role="img" aria-label="Bug forecast for axios, next 90 days" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<clipPath id="card"><rect width="760" height="700" rx="16"/></clipPath>
+<g clip-path="url(#card)">
+<rect width="760" height="700" fill="#FFFFFF"/>
+<rect width="760" height="128" fill="#24487A"/>
+<g transform="translate(668 62) scale(1.9)">
+<circle cx="-9" cy="-8" r="9" fill="#F2A93B"/><g stroke="#F2A93B" stroke-width="2.5" stroke-linecap="round"><line x1="3.0" y1="-8.0" x2="7.0" y2="-8.0"/><line x1="-0.5" y1="0.5" x2="2.3" y2="3.3"/><line x1="-9.0" y1="4.0" x2="-9.0" y2="8.0"/><line x1="-17.5" y1="0.5" x2="-20.3" y2="3.3"/><line x1="-21.0" y1="-8.0" x2="-25.0" y2="-8.0"/><line x1="-17.5" y1="-16.5" x2="-20.3" y2="-19.3"/><line x1="-9.0" y1="-20.0" x2="-9.0" y2="-24.0"/><line x1="-0.5" y1="-16.5" x2="2.3" y2="-19.3"/></g>
+<g fill="#E4EBF5"><circle cx="-4" cy="3" r="8"/><circle cx="6" cy="-3" r="11"/><circle cx="17" cy="4" r="7"/><rect x="-4" y="3" width="21" height="8"/></g>
+<path d="M2 11h9l-5 7h5l-12 13 4-10h-5z" fill="#F6B93B"/></g>
+<text x="32" y="56" font-size="34" font-weight="700" fill="#FFFFFF">Bug forecast</text>
+<text x="32" y="86" font-size="18" fill="#D5E2F5">axios, next 90 days</text>
+<text x="32" y="110" font-size="14" fill="#A9BEDD">issued 2026-12-23</text>
+<g fill="#4E4A78"><circle cx="37" cy="154" r="8"/><circle cx="47" cy="148" r="11"/><circle cx="58" cy="155" r="7"/><rect x="37" y="154" width="21" height="8"/></g><path d="M47 160h9l-5 8h5l-12 14 4-11h-5z" fill="#F6B93B"/>
+<text x="86" y="156" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="16" fill="#17243A">lib/adapters/http.js</text>
+<text x="86" y="175" font-size="13" fill="#5A687D">47 fixes in the last year, latest 2 days ago</text>
+<text x="728" y="162" text-anchor="end" font-size="28" font-weight="700" fill="#17243A">82%</text>
+<text x="728" y="178" text-anchor="end" font-size="12" fill="#5A687D">storm files</text>
+<rect y="188" width="760" height="60" fill="#F2F5FA"/>
+<g fill="#4E4A78"><circle cx="37" cy="214" r="8"/><circle cx="47" cy="208" r="11"/><circle cx="58" cy="215" r="7"/><rect x="37" y="214" width="21" height="8"/></g><path d="M47 220h9l-5 8h5l-12 14 4-11h-5z" fill="#F6B93B"/>
+<text x="86" y="216" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="16" fill="#17243A">index.d.cts</text>
+<text x="86" y="235" font-size="13" fill="#5A687D">27 fixes in the last year, latest 43 days ago</text>
+<text x="728" y="222" text-anchor="end" font-size="28" font-weight="700" fill="#17243A">82%</text>
+<text x="728" y="238" text-anchor="end" font-size="12" fill="#5A687D">storm files</text>
+<g fill="#4E4A78"><circle cx="37" cy="274" r="8"/><circle cx="47" cy="268" r="11"/><circle cx="58" cy="275" r="7"/><rect x="37" y="274" width="21" height="8"/></g><path d="M47 280h9l-5 8h5l-12 14 4-11h-5z" fill="#F6B93B"/>
+<text x="86" y="276" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="16" fill="#17243A">index.d.ts</text>
+<text x="86" y="295" font-size="13" fill="#5A687D">25 fixes in the last year, latest 43 days ago</text>
+<text x="728" y="282" text-anchor="end" font-size="28" font-weight="700" fill="#17243A">82%</text>
+<text x="728" y="298" text-anchor="end" font-size="12" fill="#5A687D">storm files</text>
+<rect y="308" width="760" height="60" fill="#F2F5FA"/>
+<g fill="#4E4A78"><circle cx="37" cy="334" r="8"/><circle cx="47" cy="328" r="11"/><circle cx="58" cy="335" r="7"/><rect x="37" y="334" width="21" height="8"/></g><path d="M47 340h9l-5 8h5l-12 14 4-11h-5z" fill="#F6B93B"/>
+<text x="86" y="336" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="16" fill="#17243A">lib/adapters/fetch.js</text>
+<text x="86" y="355" font-size="13" fill="#5A687D">21 fixes in the last year, latest 3 days ago</text>
+<text x="728" y="342" text-anchor="end" font-size="28" font-weight="700" fill="#17243A">82%</text>
+<text x="728" y="358" text-anchor="end" font-size="12" fill="#5A687D">storm files</text>
+<g fill="#4E4A78"><circle cx="37" cy="394" r="8"/><circle cx="47" cy="388" r="11"/><circle cx="58" cy="395" r="7"/><rect x="37" y="394" width="21" height="8"/></g><path d="M47 400h9l-5 8h5l-12 14 4-11h-5z" fill="#F6B93B"/>
+<text x="86" y="396" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="16" fill="#17243A">lib/core/Axios.js</text>
+<text x="86" y="415" font-size="13" fill="#5A687D">17 fixes in the last year, latest 3 days ago</text>
+<text x="728" y="402" text-anchor="end" font-size="28" font-weight="700" fill="#17243A">82%</text>
+<text x="728" y="418" text-anchor="end" font-size="12" fill="#5A687D">storm files</text>
+<rect y="428" width="760" height="60" fill="#F2F5FA"/>
+<g fill="#4E4A78"><circle cx="37" cy="454" r="8"/><circle cx="47" cy="448" r="11"/><circle cx="58" cy="455" r="7"/><rect x="37" y="454" width="21" height="8"/></g><path d="M47 460h9l-5 8h5l-12 14 4-11h-5z" fill="#F6B93B"/>
+<text x="86" y="456" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="16" fill="#17243A">lib/utils.js</text>
+<text x="86" y="475" font-size="13" fill="#5A687D">11 fixes in the last year, latest 2 days ago</text>
+<text x="728" y="462" text-anchor="end" font-size="28" font-weight="700" fill="#17243A">82%</text>
+<text x="728" y="478" text-anchor="end" font-size="12" fill="#5A687D">storm files</text>
+<g fill="#7890AB"><circle cx="37" cy="514" r="8"/><circle cx="47" cy="508" r="11"/><circle cx="58" cy="515" r="7"/><rect x="37" y="514" width="21" height="8"/></g><g stroke="#2F7FC1" stroke-width="2.5" stroke-linecap="round"><line x1="41" y1="527" x2="38" y2="535"/><line x1="49" y1="527" x2="46" y2="535"/><line x1="57" y1="527" x2="54" y2="535"/></g>
+<text x="86" y="516" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="16" fill="#17243A">lib/core/dispatchRequest.js</text>
+<text x="86" y="535" font-size="13" fill="#5A687D">8 fixes in the last year, latest 15 days ago</text>
+<text x="728" y="522" text-anchor="end" font-size="28" font-weight="700" fill="#17243A">38%</text>
+<text x="728" y="538" text-anchor="end" font-size="12" fill="#5A687D">rain files</text>
+<rect y="548" width="760" height="60" fill="#F2F5FA"/>
+<g fill="#7890AB"><circle cx="37" cy="574" r="8"/><circle cx="47" cy="568" r="11"/><circle cx="58" cy="575" r="7"/><rect x="37" y="574" width="21" height="8"/></g><g stroke="#2F7FC1" stroke-width="2.5" stroke-linecap="round"><line x1="41" y1="587" x2="38" y2="595"/><line x1="49" y1="587" x2="46" y2="595"/><line x1="57" y1="587" x2="54" y2="595"/></g>
+<text x="86" y="576" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="16" fill="#17243A">lib/core/AxiosHeaders.js</text>
+<text x="86" y="595" font-size="13" fill="#5A687D">12 fixes in the last year, latest 43 days ago</text>
+<text x="728" y="582" text-anchor="end" font-size="28" font-weight="700" fill="#17243A">38%</text>
+<text x="728" y="598" text-anchor="end" font-size="12" fill="#5A687D">rain files</text>
+<rect y="608" width="760" height="1" fill="#D5DDEA"/>
+<text x="32" y="638" font-size="14" fill="#17243A">Past 8 seasons here: 82% of storm files got a fix within 90 days, against 17% of all files</text>
+<text x="32" y="657" font-size="14" fill="#17243A">(4.8× more often).</text>
+<text x="32" y="684" font-size="12" fill="#5A687D">Made with bugcast from git history. % = share of similar files that got a fix.</text>
+</g><rect x="0.5" y="0.5" width="759" height="699" rx="16" fill="none" stroke="#C6D0E0"/></svg>
