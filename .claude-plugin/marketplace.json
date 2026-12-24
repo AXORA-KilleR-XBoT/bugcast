@@ -1,0 +1,12 @@
+{
+  "name": "bugcast",
+  "owner": { "name": "AXORA-KilleR-XBoT" },
+  "description": "bugcast: a bug forecast from your git history",
+  "plugins": [
+    {
+      "name": "bugcast",
+      "source": "./",
+      "description": "A bug forecast from your git history, with its accuracy measured on your own repo."
+    }
+  ]
+}
